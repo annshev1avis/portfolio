@@ -1,0 +1,23 @@
+@font-face {
+    font-family: "SF Pro";
+    src: url("/fonts/SF-Pro-regular.woff2");
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: "SF Pro";
+    src: url("/fonts/SF-Pro-medium.woff2");
+    font-weight: 500;
+}
+
+@font-face {
+    font-family: "SF Pro";
+    src: url("/fonts/SF-Pro-semibold.woff2");
+    font-weight: 600;
+}
+
+@font-face {
+    font-family: "SF Mono";
+    src: url("/fonts/SF-Mono-regular.woff2");
+    font-weight: 400;
+}

@@ -1,0 +1,39 @@
+:root {
+    /* Цвета */
+    --color-bg-primary: #FFFFFF;
+    --color-bg-secondary: #F2F2F2;
+    --color-button: #000000;
+    --color-button-hovered: #2e2e2e;
+    --color-text-primary: #000000;
+    --color-text-secondary: #9D9C9F;
+    --color-text-secondary-hovered: #868686;
+    --color-text-inverted: #FFFFFF;
+    --color-stroke: #DDDDDD;
+    --yellow: #F8AF2A;
+
+    /* Типографика */
+    --font-family-base: "SF Pro";
+    --font-family-mono: "SF Mono";
+
+    /* Размеры шрифтов */
+    --font-size-h1: 2.6rem;
+    --font-size-h2: 1.6rem;
+    --font-size-h3: 1.8rem;
+    --font-size-p: 1.6rem;
+    --font-size-small: 1.4rem;
+    --font-size-xsmall: 1.2rem;
+
+    /* Отступы */
+    --space-1: 0.4rem;
+    --space-2: 0.8rem;
+    --space-3: 1.2rem;
+    --space-4: 1.6rem;
+    --space-5: 2rem;
+    --space-6: 2.4rem;
+    --space-8: 3.2rem;
+
+    /* Радиусы */
+    --radius-s: 1rem;
+    --radius-m: 1.6rem;
+    --radius-l: 3rem;
+}

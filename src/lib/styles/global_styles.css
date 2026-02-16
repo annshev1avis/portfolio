@@ -1,0 +1,47 @@
+/* Global */
+@import "global/fonts.css";
+@import "global/reboot.css";
+@import "global/variables.css";
+
+:root {
+    font-size: 62.5%;
+}
+
+/* Типография */
+body {
+    font-family: var(--font-family-base);
+}
+
+.container {
+    width: 760px;
+    padding: 0 var(--space-8);
+    margin: 0 auto;
+}
+
+.title-h1 {
+    font-size: var(--font-size-h1);
+    font-weight: 600;
+}
+
+.title-h2 {
+    font-size: var(--font-size-h2);
+    font-weight: 500;
+    color: var(--color-text-secondary);
+}
+
+.text {
+    font-size: var(--font-size-p);
+    font-weight: 400;
+}
+
+.button-text {
+    font-size: var(--font-size-small);
+    font-weight: 500;
+}
+
+@media (width < 800px) {
+    .container {
+        width: 100%;
+        padding: 0 var(--space-8);
+    }
+}
